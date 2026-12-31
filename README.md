@@ -1,21 +1,25 @@
-# 👋 Hi, I'm Vishnu — Software Developer
+# 👋 Hi, I'm Vishnu — Agentic Full-Stack Developer
 
-Welcome to my corner of the internet! I'm a passionate **Software Developer** who thrives on building fast, accessible, and responsive web applications using **Angular** and **React** and some backend skills like **Node**,**Express** and **MongoDB**.
+Welcome to my corner of the internet! I'm a passionate **Agentic Full-Stack Developer** who thrives on building scalable, responsive web applications and intelligent AI-powered solutions using **React**, **Node.js**, **Java Spring Boot**, **Python** and modern AI technologies.
 
 ## 🚀 About Me
 
-- 💻 I specialize in crafting modern UI/UX with **Angular** and **React**
-- 🔍 Focused on writing clean, maintainable, and scalable code
-- 🌐 I care deeply about web performance, accessibility, and user-centered design
-- 🎯 Constant learner — always exploring new fullstack tools and frameworks
+- 💻 I specialize in building modern web applications with **React** and **TypeScript**
+- ⚙️ Experienced in backend development using **Node.js**, **Express**, **Java Spring Boot** and **Python**
+- 🤖 Passionate about developing **AI Agents**, agentic workflows, and intelligent automation
+- 🧠 Exploring **Context Engineering** and building context-aware AI solutions
+- 🎯 Constant learner — always exploring emerging full-stack and AI technologies
 
 ## 🛠️ Tech Stack
 
 **Frameworks & Libraries:**  
-`Angular` · `React` · `RxJS` · `TypeScript` · `JavaScript`  · `Tailwind CSS` · `Bootstrap`  `Node` · `Jasmine` · `Karma` · `Angular Material` 
+`React` · `TypeScript` · `JavaScript` · `Tailwind CSS` · `Bootstrap` · `Node.js` · `Express.js` · `Java` · `Spring Boot` . `Python`
+
+**AI & Agentic Engineering:**  
+`Agentic AI` · `AI Agents` · `Context Engineering` · `LLM Integration` · `Agentic Workflows` · `Prompt Engineering` · `AI Automation`
 
 **Tools & Platforms:**  
-`Git` · `GitHub` · `VS Code` · `Webpack` · `Figma` · `Jira` · `Netlify` · `Vercel`· `Gitlab`· `Postman` · `SonarQube` · `Vercel`
+`Git` · `GitHub` · `GitLab` · `VS Code` · `Postman` · `Webpack` · `Figma` · `Jira` · `SonarQube` · `Netlify` · `Vercel`
 
 ## 📫 Let's Connect
 
@@ -25,9 +29,3 @@ Welcome to my corner of the internet! I'm a passionate **Software Developer** wh
 - 📩 Email: vishnuvettiyil11@gmail.com
 
 Thanks for stopping by! 👋
-
-
-<!---
-vishnuEvolOss/vishnuEvolOss is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
